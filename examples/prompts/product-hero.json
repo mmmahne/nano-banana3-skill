@@ -1,0 +1,10 @@
+{
+  "purpose": "hero image for a minimalist coffee brand landing page, text will be overlaid on the left third",
+  "format": "landscape 16:9, photorealistic studio product photography, sharp, natural textures",
+  "subject": "a matte black ceramic pour-over coffee dripper on a pale oak counter, a thin stream of coffee falling into a clear glass server",
+  "composition": "product in the right third of the frame, filling about 55 percent of the frame height; the left third is calm, empty, softly lit wall for headline text",
+  "camera": "50mm lens at eye level, slight 10 degree downward angle, shallow depth of field focused on the dripper rim",
+  "lighting": "large softbox from the right, gentle fill from the left, warm morning tone, soft shadow falling left",
+  "palette": ["#1C1C1C", "#E9E2D6", "#B88A5A"],
+  "negative": "an uncluttered scene with only the dripper, the server and the counter; plain wall without logos or writing; hands not in frame"
+}

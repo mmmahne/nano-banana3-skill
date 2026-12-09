@@ -1,0 +1,13 @@
+{
+  "purpose": "event poster for social media",
+  "format": "portrait 3:4 poster, mid-century modern graphic design",
+  "text": {
+    "headline": "JAKARTA JAZZ NIGHT",
+    "subline": "SAT 20 DEC 2026 - 19.00",
+    "rule": "render both lines exactly as written, all caps, nothing else written anywhere"
+  },
+  "typography": "headline in a tall condensed bold sans-serif across the top third, subline in a small wide-tracked sans-serif at the bottom",
+  "artwork": "bold geometric silhouette of a saxophone made of overlapping circles and arcs in the center",
+  "palette": ["#C8553D", "#1D3557", "#F1E3D3"],
+  "texture": "subtle risograph grain and slight paper texture"
+}

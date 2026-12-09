@@ -1,0 +1,30 @@
+# Session cookies are passwords: never commit anything that looks like them
+*cookies*.json
+*cookies*.txt
+*cookies*.bak
+*cookies*.json.*
+*.cookies
+!cookies.example.json
+.env
+.env.*
+*.pem
+*.key
+.nano-banana-pro/
+sessions/
+quota_state.json
+
+# Raw generations and private references (only examples/ is published)
+out/
+raw/
+refs/
+
+# Local tooling
+.claude/
+*.log
+*.zip
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+Thumbs.db
